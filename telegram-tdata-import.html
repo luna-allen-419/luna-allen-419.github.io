@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Telegram Tdata怎么导入？桌面端换电脑步骤</title>
+<meta name="description" content="Telegram Tdata 怎么导入桌面端？本文讲清 Tdata 与 JSON 的区别、Windows 便携版目录放置、换电脑前的备份，以及导入后打不开或掉线的排查顺序。">
+<link rel="canonical" href="https://luna-allen-419.github.io/telegram-tdata-import.html">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="./index.html">账号选购笔记</a>
+<a href="./index.html">首页</a><a href="./apple-id.html">苹果ID</a><a href="./telegram.html">Telegram</a><a href="./tiktok.html">TikTok</a><a href="./facebook.html">Facebook</a></header>
+
+<h1>Telegram Tdata 怎么导入桌面端？换电脑登录步骤</h1>
+<p>Tdata 是 Telegram Desktop 的本地登录数据，不是账号密码。若交付内容写着「TDATA + JSON Session」，通常要配合 Windows 桌面端使用；自己的账号换电脑，能正常接收验证码时，直接登录官方客户端即可，不必复制 Tdata。</p>
+
+<h2>一、先确认交付的是哪种文件</h2>
+<p>先看压缩包内容，不要只看商品名称。桌面端 Tdata 通常是名为 <strong>tdata</strong> 的文件夹，里面有会话数据；附带的 JSON 多用于保存账号资料，并不是双击就能导入的配置。</p>
+<ul>
+<li><strong>TDATA + JSON</strong>：按桌面端 Tdata 方式处理，JSON 留作查看交付信息；</li>
+<li><strong>Mobile Session + JSON</strong>：属于移动端会话格式，不等于 Telegram Desktop 的 tdata 文件夹；</li>
+<li><strong>API 链接</strong>：走 api_id、api_hash 对应的登录流程，不需要寻找 tdata 目录。</li>
+</ul>
+<p>三种格式的区别可先看 <a href="./telegram.html">Telegram 账号购买指南</a>；实际可选规格以 <a href="https://gotacc.com/categories/telegram">GotAcc Telegram 分类</a> 的商品说明为准。</p>
+
+<h2>二、导入前做好备份和隔离</h2>
+<p>只处理自己拥有或获授权使用的数据。把压缩包解压到单独的工作目录，不要运行陌生程序。桌面端从 <a href="https://desktop.telegram.org/">Telegram Desktop 官网</a> 下载，Windows 可选 Portable 便携版，便于使用独立目录。</p>
+<p>电脑上若已登录其他账号，先完全退出客户端，再备份原来的 tdata 文件夹。不要直接覆盖旧目录，也不要把登录数据放进网盘同步目录。若商品标明已开两步验证，把 2FA 密码单独保存好。</p>
+
+<h2>三、Windows 便携版的放置顺序</h2>
+<ol>
+<li>新建一个独立文件夹，把官方便携版 Telegram.exe 和交付的 tdata 文件夹放在同一级；</li>
+<li>检查路径应是「程序目录/tdata/会话数据」，不要多套一层变成「tdata/tdata」；</li>
+<li>确认 Telegram 已完全退出，再启动这个目录里的 Telegram.exe，不要使用桌面旧快捷方式；</li>
+<li>启动后先查看会话和账号资料是否匹配，再进入「设置 → 设备」检查活动会话；</li>
+<li>确认能正常使用后，按自己的安全需求修改两步验证密码、检查邮箱与登录设备，并妥善保存恢复信息。</li>
+</ol>
+<p>安装版与便携版读取数据的位置可能不同，不要直接套用目录方法。导入失败时先核对交付说明，不要随意移动、改名其中的文件。</p>
+
+<h2>四、换电脑后怎么验收和排查</h2>
+<p>打开一个已有聊天，检查头像、用户名和会话，再到「设备」里确认当前桌面会话。能打开旧界面不等于后续一定稳定，仍要检查两步验证、绑定信息和异常会话。规格、价格与售后以 <a href="https://gotacc.com/categories/telegram-tdata">Tdata / 协议号分类</a> 的商品页为准。</p>
+<ul>
+<li><strong>启动后仍要求手机号登录</strong>：多半是目录层级、客户端读取位置或数据格式不对，先检查是否多套了一层文件夹；</li>
+<li><strong>打开的是原来的账号</strong>：可能启动了安装版或旧快捷方式，确认正在运行新目录中的程序；</li>
+<li><strong>提示需要密码</strong>：这是两步验证密码，不是短信验证码，按交付资料填写；</li>
+<li><strong>会话很快失效</strong>：停止在多台设备重复导入同一份数据，保留订单号、文件截图和客户端版本，再按售后约定处理。</li>
+</ul>
+<p>若问题变成「手机号登录收不到验证码」，不要再照搬 Tdata 步骤，应改看 <a href="https://gotacc.com/blog/telegram-no-code-fix">Telegram 不来码排查</a>。选购和号龄问题可参考 <a href="https://gotacc.com/blog/telegram-account-buy-guide">Telegram 账号购买指南</a>，具体售后以 <a href="https://gotacc.com/terms">服务条款</a> 为准。</p>
+
+<h2>常见问题</h2>
+<ul>
+<li><strong>JSON 文件要导入哪里？</strong>一般不需要单独导入，先按交付说明核对它保存的是账号资料还是会话信息。</li>
+<li><strong>Tdata 能直接导入手机 Telegram 吗？</strong>不能这样理解。它是桌面端数据，手机登录通常仍走官方手机号流程。</li>
+<li><strong>自己的账号换电脑必须复制 Tdata 吗？</strong>不必须。能正常登录时，直接在官方客户端登录并检查设备即可。</li>
+<li><strong>可以覆盖原来的 tdata 文件夹吗？</strong>不建议。先退出客户端并备份，使用独立目录更便于恢复。</li>
+<li><strong>导入后还要检查什么？</strong>核对账号资料、活动设备和两步验证；异常会话及后续处理按商品说明和服务条款执行。</li>
+</ul>
+
+<footer>这份笔记是个人整理，链接指向 <a href="https://gotacc.com/">GotAcc 自动发货账号商城</a> 的对应分类与文章；商品规格、价格与售后以商品页说明为准。</footer>
+</body>
+</html>
